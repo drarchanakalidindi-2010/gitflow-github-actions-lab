@@ -1,1 +1,1 @@
-# gitflow-github-actions-lab
+This project demonstrates Gitflow workflow.
