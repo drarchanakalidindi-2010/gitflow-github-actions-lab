@@ -1,1 +1,1 @@
-This project demonstrates Gitflow workflow.
+This project demonstrates Gitflow and GitHub Actions.
